@@ -4,38 +4,15 @@ using System.Text;
 
 namespace BlaisePascal.WarSystem.Domain
 {
-    class Weapon
+    public abstract class Weapon : IAttacker
     {
+        public string Material { get; protected set; }
 
-        public string Material { get; private set; }
-
-        public string Type { get; private set; }
-
-        public Weapon(string material, string type)
+        public Weapon(string material)
         {
             Material = material;
-            Type = type;
         }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        public abstract string Attack();
     }
 }

@@ -2,16 +2,7 @@
 {
     public interface IAttacker
     {
-        
-        public string Attack()
-        {
-
-
-
-            
-
-
-        }
-
+        string Attack();
     }
+
 }
