@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="BlaisePascal.WarSystem.UIconsole/BlaisePascal.WarSystem.UIconsole.csproj" />
+    <Project Path="src/BlaisePascal.WarSystem.Domain/BlaisePascal.WarSystem.Domain.csproj" />
+  </Folder>
+</Solution>
