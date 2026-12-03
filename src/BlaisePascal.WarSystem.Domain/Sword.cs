@@ -8,14 +8,22 @@ namespace BlaisePascal.WarSystem.Domain
     {
         public int BladeLength { get; set; }
 
-        public Sword(string material, int bladeLength) : base(material)
+
+        public override bool CanAttack { set => throw new NotImplementedException(); }
+
+
+        public Sword(string material, int bladeLength, int durability) : base(material, durability)
         {
             BladeLength = bladeLength;
         }
 
-        public override string Attack()
+        public override string GetActionDescription()
         {
             return $"Attacked with a {Material} sword that is {BladeLength} cm.";
+        }
+        public override int Attack()
+        {
+            return 0;
         }
     }
 }

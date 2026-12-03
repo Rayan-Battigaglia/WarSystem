@@ -2,7 +2,9 @@
 {
     public interface IAttacker
     {
-        string Attack();
+        public bool CanAttack { get; }
+        int Attack();
+        string GetActionDescription();
     }
 
 }

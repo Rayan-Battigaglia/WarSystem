@@ -7,12 +7,29 @@ namespace BlaisePascal.WarSystem.Domain
     public abstract class Weapon : IAttacker
     {
         public string Material { get; protected set; }
+        public int Durability { get; protected set; }
 
-        public Weapon(string material)
+        public Weapon(string material, int durability)
         {
+            if(durability < 0)
+            {
+                throw new ArgumentException("Durability cannot be negative.");
+            }
+            else
+            {
+
+                CanAttack = true;
+
+            }
             Material = material;
+            Durability = durability;
         }
 
-        public abstract string Attack();
+        public abstract int Attack();
+        public abstract string GetActionDescription();
+        public abstract bool CanAttack { get; set; }
+
+
+
     }
 }
